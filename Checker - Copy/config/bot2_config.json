@@ -1,0 +1,8 @@
+{
+  "BASE_URL": "https://infiniteautowerks.com",
+  "CHECKOUT_URL": "https://infiniteautowerks.com/my-account/add-payment-method/",
+  "STRIPE_URL": "https://api.stripe.com/v1/payment_methods",
+  "STRIPE_PK": "pk_live_51MwcfkEreweRX4nm5w8ZHSNocRHb26wAr6tKUO2Se6ktphpx5DXKAvTPJA1rpBGERvnH7ChnYSEHgBcPmzLWfmvF00lYOO64Yq",
+  "USER_AGENT": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0.0.0 Safari/537.36",
+  "GROUP_CHAT_ID": "-5156241697"
+}

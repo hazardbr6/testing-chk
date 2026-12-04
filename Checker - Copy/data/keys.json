@@ -1,0 +1,84 @@
+{
+  "SIL-NE6QMXTT2CLJ": {
+    "credits": 150,
+    "used": true,
+    "created_at": 1784679733,
+    "redeemed_by": {
+      "user_id": 999999999,
+      "username": "@testuser",
+      "redeemed_at": 1784679733
+    }
+  },
+  "SIL-7S3W6AK52TWT": {
+    "credits": 150,
+    "used": true,
+    "created_at": 1784679733,
+    "redeemed_by": {
+      "user_id": 999999999,
+      "username": "@testuser",
+      "redeemed_at": 1784681475
+    }
+  },
+  "SIL-6YGP6KCDJ7GK": {
+    "credits": 150,
+    "used": true,
+    "created_at": 1784679906,
+    "redeemed_by": {
+      "user_id": 7854198383,
+      "username": "@Masfoori01",
+      "redeemed_at": 1784679927
+    }
+  },
+  "CST-HVWT4BNGFDWR": {
+    "credits": 1,
+    "used": true,
+    "created_at": 1784679977,
+    "redeemed_by": {
+      "user_id": 7854198383,
+      "username": "@Masfoori01",
+      "redeemed_at": 1784679997
+    }
+  },
+  "SIL-8CTDKXP5PKXP": {
+    "credits": 150,
+    "used": false,
+    "created_at": 1784681475,
+    "redeemed_by": null
+  },
+  "SIL-T68D4RCJWU7B": {
+    "credits": 150,
+    "used": false,
+    "created_at": 1784681475,
+    "redeemed_by": null
+  },
+  "CST-LN5PAP7W479K": {
+    "credits": 100000,
+    "used": true,
+    "created_at": 1784682224,
+    "redeemed_by": {
+      "user_id": 7854198383,
+      "username": "@Masfoori01",
+      "redeemed_at": 1784682241
+    }
+  },
+  "SIL-R9PMDXUGB4S6": {
+    "credits": 150,
+    "used": true,
+    "created_at": 1784682391,
+    "redeemed_by": {
+      "user_id": 999999999,
+      "username": "@testuser",
+      "redeemed_at": 1784682391
+    }
+  },
+  "SIL-J5EBMHT4CM27": {
+    "credits": 150,
+    "used": true,
+    "created_at": 1784687278,
+    "redeemed_by": {
+      "user_id": 7854198383,
+      "username": "@Masfoori01",
+      "redeemed_at": 1784687356
+    }
+  }
+}

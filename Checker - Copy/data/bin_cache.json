@@ -1,0 +1,72 @@
+{
+  "463342": {
+    "bin": "463342",
+    "bank": "BPCE",
+    "country": "France",
+    "country_flag": "\ud83c\uddeb\ud83c\uddf7",
+    "scheme": "VISA",
+    "type": "CREDIT",
+    "brand": "VISA GOLD",
+    "vbv": "\u2705 Non(Auto)-Vbv \u2705"
+  },
+  "528847": {
+    "bin": "528847",
+    "bank": "REPUBLIC BANK & TRUST COMPANY",
+    "country": "United States of America (the)",
+    "country_flag": "\ud83c\uddfa\ud83c\uddf8",
+    "scheme": "MASTERCARD",
+    "type": "PREPAID",
+    "brand": "MASTERCARD PREPAID CONSUMER INCENTIVE",
+    "vbv": "\u274c Vbv \u274c"
+  },
+  "411111": {
+    "bin": "411111",
+    "bank": "JYSKE BANK, HJ\u00d8RRING",
+    "country": "\ud83c\udde9\ud83c\uddf0 Denmark",
+    "country_flag": "",
+    "scheme": "\ud83c\udde9\ud83c\uddf0 DENMARK",
+    "type": "\ud83c\udde9\ud83c\uddf0 DENMARK",
+    "brand": "\ud83c\udde9\ud83c\uddf0 DENMARK",
+    "vbv": "\u274c Vbv \u274c"
+  },
+  "400022": {
+    "bin": "400022",
+    "bank": "NAVY FEDERAL CREDIT UNION",
+    "country": "United States of America (the)",
+    "country_flag": "\ud83c\uddfa\ud83c\uddf8",
+    "scheme": "VISA",
+    "type": "DEBIT",
+    "brand": "VISA CLASSIC",
+    "vbv": "\u274c Vbv \u274c"
+  },
+  "400344": {
+    "bin": "400344",
+    "bank": "CAPITAL ONE, NATIONAL ASSOCIATION",
+    "country": "United States of America (the)",
+    "country_flag": "\ud83c\uddfa\ud83c\uddf8",
+    "scheme": "VISA",
+    "type": "CREDIT",
+    "brand": "VISA TRADITIONAL",
+    "vbv": "\u274c Vbv \u274c"
+  },
+  "400895": {
+    "bin": "400895",
+    "bank": "THE BANCORP BANK, NATIONAL ASSOCIATION",
+    "country": "United States of America (the)",
+    "country_flag": "\ud83c\uddfa\ud83c\uddf8",
+    "scheme": "VISA",
+    "type": "DEBIT",
+    "brand": "VISA CLASSIC",
+    "vbv": "\u274c Vbv \u274c"
+  },
+  "403163": {
+    "bin": "403163",
+    "bank": "SUTTON BANK",
+    "country": "United States of America (the)",
+    "country_flag": "\ud83c\uddfa\ud83c\uddf8",
+    "scheme": "VISA",
+    "type": "PREPAID",
+    "brand": "VISA CLASSIC",
+    "vbv": "\u274c Vbv \u274c"
+  }
+}

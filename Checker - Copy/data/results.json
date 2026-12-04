@@ -1,0 +1,2130 @@
+[
+  {
+    "timestamp": "2026-08-17 21:03:56",
+    "user_id": 6616115464,
+    "card": "4283322118540309|10|28|109",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "Connected \ud83c\uddf8\ud83c\uddec Singapore"
+  },
+  {
+    "timestamp": "2026-09-26 01:42:38",
+    "user_id": 6616115464,
+    "card": "371115609071003|07|29|3435",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:42:45",
+    "user_id": 6616115464,
+    "card": "4000223618132807|03|30|205",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:42:49",
+    "user_id": 6616115464,
+    "card": "4000223202236576|09|28|317",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:43:02",
+    "user_id": 6616115464,
+    "card": "4003447779196403|03|28|727",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:43:23",
+    "user_id": 6616115464,
+    "card": "4003447783683040|03|28|021",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:43:37",
+    "user_id": 6616115464,
+    "card": "4003448219585668|04|29|652",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:43:43",
+    "user_id": 6616115464,
+    "card": "4003449306619683|04|29|693",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:43:49",
+    "user_id": 6616115464,
+    "card": "4008950001167360|03|29|552",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:46:05",
+    "user_id": 6616115464,
+    "card": "4008950014867840|07|29|036",
+    "status": "Declined",
+    "detail": "Declined | Connection Error: HTTPSConnectionPool(host='api.stripe.com', port=443): Read timed out. (read timeout=15)",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:46:05",
+    "user_id": 6616115464,
+    "card": "4008950029487139|08|29|118",
+    "status": "Declined",
+    "detail": "Declined | Connection Error: HTTPSConnectionPool(host='api.stripe.com', port=443): Read timed out. (read timeout=15)",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:46:05",
+    "user_id": 6616115464,
+    "card": "4008950010501385|06|29|894",
+    "status": "Declined",
+    "detail": "Declined | Connection Error: HTTPSConnectionPool(host='api.stripe.com', port=443): Read timed out. (read timeout=15)",
+    "proxy": "\ud83c\uddf5\ud83c\uddf1"
+  },
+  {
+    "timestamp": "2026-09-26 01:46:33",
+    "user_id": 6616115464,
+    "card": "4008950048748073|10|29|316",
+    "status": "Declined",
+    "detail": "Declined | Connection Error: HTTPSConnectionPool(host='api.stripe.com', port=443): Max retries exceeded with url: /v1/payment_methods (Caused by NewConnectionError(\"HTTPSConnection(host='api.stripe.com', port=443): Failed to establish a new connection: [WinError 10013] An attempt was made to access a socket in a way forbidden by its access permissions\"))",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 01:46:38",
+    "user_id": 6616115464,
+    "card": "4008950053843538|11|29|973",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Unable to verify your request. Please refresh the page and try again.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 01:46:39",
+    "user_id": 6616115464,
+    "card": "4008950049114754|10|29|264",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Unable to verify your request. Please refresh the page and try again.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 01:47:01",
+    "user_id": 6616115464,
+    "card": "4008950082737180|01|30|820",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:47:01",
+    "user_id": 6616115464,
+    "card": "4008950059712257|11|29|224",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:47:02",
+    "user_id": 6616115464,
+    "card": "4008950092969021|02|30|238",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:47:39",
+    "user_id": 6616115464,
+    "card": "4008950108433830|03|30|110",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:47:40",
+    "user_id": 6616115464,
+    "card": "4008950104936448|03|30|252",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:47:42",
+    "user_id": 6616115464,
+    "card": "4008950106596851|03|30|590",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:48:00",
+    "user_id": 6616115464,
+    "card": "4008950114085657|04|30|705",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:48:06",
+    "user_id": 6616115464,
+    "card": "4008950115546913|04|30|508",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:48:08",
+    "user_id": 6616115464,
+    "card": "4008950110984275|03|30|726",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:48:23",
+    "user_id": 6616115464,
+    "card": "4031630104680094|04|30|184",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:48:29",
+    "user_id": 6616115464,
+    "card": "4008950120740063|04|30|610",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:48:29",
+    "user_id": 6616115464,
+    "card": "4016360023122007|12|26|961",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:48:56",
+    "user_id": 6616115464,
+    "card": "4031630111668272|10|29|073",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:48:56",
+    "user_id": 6616115464,
+    "card": "4031630110598645|06|29|727",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:49:24",
+    "user_id": 6616115464,
+    "card": "4031630130288011|08|29|856",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:49:26",
+    "user_id": 6616115464,
+    "card": "4031630112307409|06|29|600",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:49:35",
+    "user_id": 6616115464,
+    "card": "4031630133946615|09|28|979",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:49:47",
+    "user_id": 6616115464,
+    "card": "4143980448723752|09|27|363",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:49:52",
+    "user_id": 6616115464,
+    "card": "4147202585797127|01|28|772",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:49:58",
+    "user_id": 6616115464,
+    "card": "4147202720016037|01|30|695",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:50:19",
+    "user_id": 6616115464,
+    "card": "4147203801845583|07|31|554",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:50:24",
+    "user_id": 6616115464,
+    "card": "4147203770555437|04|31|289",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:50:25",
+    "user_id": 6616115464,
+    "card": "4147202739896999|04|30|161",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:50:41",
+    "user_id": 6616115464,
+    "card": "4182120030418154|10|26|192",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:50:44",
+    "user_id": 6616115464,
+    "card": "4207670286022200|02|28|608",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:50:49",
+    "user_id": 6616115464,
+    "card": "4213890015420705|12|27|376",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:51:33",
+    "user_id": 6616115464,
+    "card": "4213890050803021|09|27|771",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:51:33",
+    "user_id": 6616115464,
+    "card": "4221749074530178|06|29|701",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:51:53",
+    "user_id": 6616115464,
+    "card": "4232190087333168|10|30|861",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:51:53",
+    "user_id": 6616115464,
+    "card": "4265884081337742|11|29|493",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:52:04",
+    "user_id": 6616115464,
+    "card": "4265884081672395|05|28|734",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:52:10",
+    "user_id": 6616115464,
+    "card": "4309380015459213|06|27|351",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:52:16",
+    "user_id": 6616115464,
+    "card": "4346720001823770|08|31|145",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:52:27",
+    "user_id": 6616115464,
+    "card": "4386290001860462|12|26|487",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:52:32",
+    "user_id": 6616115464,
+    "card": "4399921007887845|11|26|652",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:52:46",
+    "user_id": 6616115464,
+    "card": "4400665792937797|10|26|819",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:52:51",
+    "user_id": 6616115464,
+    "card": "4403931877478223|12|26|642",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:52:57",
+    "user_id": 6616115464,
+    "card": "4403931994138338|07|27|962",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:53:08",
+    "user_id": 6616115464,
+    "card": "4426441431536790|06|28|133",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:53:30",
+    "user_id": 6616115464,
+    "card": "4411050137902771|10|30|817",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:53:46",
+    "user_id": 6616115464,
+    "card": "4427422134773137|12|29|937",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:53:47",
+    "user_id": 6616115464,
+    "card": "4427320534175061|06|27|076",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:54:26",
+    "user_id": 6616115464,
+    "card": "4427427077916882|12|28|329",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:54:36",
+    "user_id": 6616115464,
+    "card": "4465421091137339|02|28|819",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:54:43",
+    "user_id": 6616115464,
+    "card": "4472270094614286|09|29|676",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:54:45",
+    "user_id": 6616115464,
+    "card": "4472270131523755|01|30|874",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:54:56",
+    "user_id": 6616115464,
+    "card": "4533048736565224|09|29|718",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:55:12",
+    "user_id": 6616115464,
+    "card": "4538260526632073|09|27|228",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:55:16",
+    "user_id": 6616115464,
+    "card": "4584155040141978|09|28|158",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:55:24",
+    "user_id": 6616115464,
+    "card": "4548870421775948|08|30|640",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:55:37",
+    "user_id": 6616115464,
+    "card": "4633420885467305|06|27|873",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:55:43",
+    "user_id": 6616115464,
+    "card": "4672180000309921|04|29|258",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:55:55",
+    "user_id": 6616115464,
+    "card": "4693080496303187|01|27|716",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:56:00",
+    "user_id": 6616115464,
+    "card": "4678515005665203|10|28|200",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:56:08",
+    "user_id": 6616115464,
+    "card": "4737024064206032|03|29|440",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:56:18",
+    "user_id": 6616115464,
+    "card": "4737033034720345|05|27|253",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf0\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-09-26 01:56:31",
+    "user_id": 6616115464,
+    "card": "4737034070410114|05|27|856",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 01:56:32",
+    "user_id": 6616115464,
+    "card": "4744780126727197|01|31|957",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 01:56:37",
+    "user_id": 6616115464,
+    "card": "4750566024632352|03|28|990",
+    "status": "Declined",
+    "detail": "Declined | {\"error\": {\"message\": \"Connection Error: ('Connection aborted.', ConnectionResetError(10054, 'An existing connection was forcibly closed by the remote host', None, 10054, None))\"}}",
+    "proxy": "\ud83c\uddee\ud83c\uddf9"
+  },
+  {
+    "timestamp": "2026-09-26 01:57:42",
+    "user_id": 6616115464,
+    "card": "4752110000482629|04|29|349",
+    "status": "Declined",
+    "detail": "Declined | {\"error\": {\"message\": \"Connection Error: HTTPSConnectionPool(host='infiniteautowerks.com', port=443): Max retries exceeded with url: /wp-admin/admin-ajax.php (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)')))\"}}",
+    "proxy": "\ud83c\uddee\ud83c\uddf9"
+  },
+  {
+    "timestamp": "2026-09-26 01:57:42",
+    "user_id": 6616115464,
+    "card": "4751400251498502|11|27|936",
+    "status": "Declined",
+    "detail": "Declined | {\"error\": {\"message\": \"Connection Error: HTTPSConnectionPool(host='infiniteautowerks.com', port=443): Max retries exceeded with url: /wp-admin/admin-ajax.php (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)')))\"}}",
+    "proxy": "\ud83c\uddee\ud83c\uddf9"
+  },
+  {
+    "timestamp": "2026-09-26 01:57:56",
+    "user_id": 6616115464,
+    "card": "4752110004161807|07|29|980",
+    "status": "Declined",
+    "detail": "Declined | {\"error\": {\"message\": \"Connection Error: HTTPSConnectionPool(host='infiniteautowerks.com', port=443): Max retries exceeded with url: /wp-admin/admin-ajax.php (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1082)')))\"}}",
+    "proxy": "\ud83c\uddee\ud83c\uddf9"
+  },
+  {
+    "timestamp": "2026-09-26 02:00:56",
+    "user_id": 6616115464,
+    "card": "4796550011287186|08|27|018",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 02:00:56",
+    "user_id": 6616115464,
+    "card": "4815820333347902|10|26|956",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 02:00:56",
+    "user_id": 6616115464,
+    "card": "4833120194001948|10|29|852",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 02:01:34",
+    "user_id": 6616115464,
+    "card": "4833130061531752|04|28|713",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:01:34",
+    "user_id": 6616115464,
+    "card": "4833120209974907|11|30|831",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:01:37",
+    "user_id": 6616115464,
+    "card": "4848100070897919|07|27|815",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:01:54",
+    "user_id": 6616115464,
+    "card": "4848100101707111|08|30|533",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:01:56",
+    "user_id": 6616115464,
+    "card": "4867960074401026|05|29|767",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:02:16",
+    "user_id": 6616115464,
+    "card": "4889030009537601|01|27|591",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:02:26",
+    "user_id": 6616115464,
+    "card": "4918660000565055|08|28|334",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:02:34",
+    "user_id": 6616115464,
+    "card": "4921817010674328|06|28|960",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:02:36",
+    "user_id": 6616115464,
+    "card": "4938450034199386|08|28|990",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:02:50",
+    "user_id": 6616115464,
+    "card": "5108750307735803|01|27|965",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:02:50",
+    "user_id": 6616115464,
+    "card": "4978740768414600|09|27|545",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:02:56",
+    "user_id": 6616115464,
+    "card": "5113797565757279|06|28|582",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:03:10",
+    "user_id": 6616115464,
+    "card": "5156769208017328|05|28|222",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:03:11",
+    "user_id": 6616115464,
+    "card": "5143773734399727|05|29|054",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:03:12",
+    "user_id": 6616115464,
+    "card": "5120429991742276|11|28|606",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:03:33",
+    "user_id": 6616115464,
+    "card": "5162400027065619|08|27|707",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:03:35",
+    "user_id": 6616115464,
+    "card": "5156769865153648|08|30|148",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:03:38",
+    "user_id": 6616115464,
+    "card": "5156769306298754|03|30|280",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:03:49",
+    "user_id": 6616115464,
+    "card": "5178016300420255|08|27|203",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:03:53",
+    "user_id": 6616115464,
+    "card": "5178059067228305|01|27|841",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:05",
+    "user_id": 6616115464,
+    "card": "5178057750834538|06|29|916",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:08",
+    "user_id": 6616115464,
+    "card": "5297700660104098|09|26|088",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:19",
+    "user_id": 6616115464,
+    "card": "5222050159058698|03|31|946",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:26",
+    "user_id": 6616115464,
+    "card": "5316925048119727|10|26|006",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:29",
+    "user_id": 6616115464,
+    "card": "5319830022073394|12|29|341",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:40",
+    "user_id": 6616115464,
+    "card": "5326147200629397|03|30|610",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:43",
+    "user_id": 6616115464,
+    "card": "5354871508206849|11|26|174",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:50",
+    "user_id": 6616115464,
+    "card": "5355907591652264|07|29|057",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:04:58",
+    "user_id": 6616115464,
+    "card": "5357610033765722|06|29|315",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:05:01",
+    "user_id": 6616115464,
+    "card": "5360366006400103|07|27|007",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:05:12",
+    "user_id": 6616115464,
+    "card": "5376521865924526|07|29|980",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:05:14",
+    "user_id": 6616115464,
+    "card": "5412820056094859|10|28|111",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:05:15",
+    "user_id": 6616115464,
+    "card": "5386211155690890|11|28|415",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:05:33",
+    "user_id": 6616115464,
+    "card": "5522532051276905|12|27|569",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:05:45",
+    "user_id": 6616115464,
+    "card": "6011004528712694|12|26|579",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:05:46",
+    "user_id": 6616115464,
+    "card": "5523854400136450|10|30|887",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:05:48",
+    "user_id": 6616115464,
+    "card": "6011006816349352|05|27|796",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-09-26 02:24:43",
+    "user_id": 6616115464,
+    "card": "371115609071003|07|29|3435",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:24:55",
+    "user_id": 6616115464,
+    "card": "4000223202236576|09|28|317",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:25:07",
+    "user_id": 6616115464,
+    "card": "4000223618132807|03|30|205",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:25:18",
+    "user_id": 6616115464,
+    "card": "4003447779196403|03|28|727",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:25:31",
+    "user_id": 6616115464,
+    "card": "4003447783683040|03|28|021",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:25:43",
+    "user_id": 6616115464,
+    "card": "4003448219585668|04|29|652",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:25:55",
+    "user_id": 6616115464,
+    "card": "4003449306619683|04|29|693",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:26:07",
+    "user_id": 6616115464,
+    "card": "4008950001167360|03|29|552",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:26:19",
+    "user_id": 6616115464,
+    "card": "4008950010501385|06|29|894",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:26:31",
+    "user_id": 6616115464,
+    "card": "4008950014867840|07|29|036",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:26:42",
+    "user_id": 6616115464,
+    "card": "4008950029487139|08|29|118",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:26:54",
+    "user_id": 6616115464,
+    "card": "4008950048748073|10|29|316",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:27:07",
+    "user_id": 6616115464,
+    "card": "4008950049114754|10|29|264",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:27:19",
+    "user_id": 6616115464,
+    "card": "4008950053843538|11|29|973",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:27:31",
+    "user_id": 6616115464,
+    "card": "4008950059712257|11|29|224",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:27:43",
+    "user_id": 6616115464,
+    "card": "4008950082737180|01|30|820",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:27:58",
+    "user_id": 6616115464,
+    "card": "4008950092969021|02|30|238",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:28:13",
+    "user_id": 6616115464,
+    "card": "4008950104936448|03|30|252",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 02:28:28",
+    "user_id": 6616115464,
+    "card": "4008950106596851|03|30|590",
+    "status": "Declined",
+    "detail": "Declined | Your card was declined.",
+    "proxy": "direct"
+  },
+  {
+    "timestamp": "2026-09-26 20:26:58",
+    "user_id": 6616115464,
+    "card": "4258937919182075|01|28|892",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:27:10",
+    "user_id": 6616115464,
+    "card": "5362953278253852|07|27|614",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:27:10",
+    "user_id": 6616115464,
+    "card": "4258939004107702|08|28|253",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:27:48",
+    "user_id": 6616115464,
+    "card": "5362953522524074|02|28|567",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:34:28",
+    "user_id": 6616115464,
+    "card": "371581397873001|08|29|1020",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:34:28",
+    "user_id": 6616115464,
+    "card": "371149501362004|12|30|2332",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:34:35",
+    "user_id": 6616115464,
+    "card": "372326884895003|06|27|3526",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:34:45",
+    "user_id": 6616115464,
+    "card": "374000666161003|07|29|0220",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:34:56",
+    "user_id": 6616115464,
+    "card": "378750652807029|06|28|8445",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\udf10"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:02",
+    "user_id": 6616115464,
+    "card": "379186138952783|05|30|7171",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:05",
+    "user_id": 6616115464,
+    "card": "379363044518079|01|27|0920",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:11",
+    "user_id": 6616115464,
+    "card": "4000223319070355|02|29|194",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:20",
+    "user_id": 6616115464,
+    "card": "4008950010316362|06|29|140",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:28",
+    "user_id": 6616115464,
+    "card": "4008950001901594|05|29|101",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:30",
+    "user_id": 6616115464,
+    "card": "4008950028271500|08|29|862",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:45",
+    "user_id": 6616115464,
+    "card": "4008950040624470|09|29|035",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:50",
+    "user_id": 6616115464,
+    "card": "4008950042188375|09|29|929",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:35:50",
+    "user_id": 6616115464,
+    "card": "4008950052253275|10|29|237",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:36:14",
+    "user_id": 6616115464,
+    "card": "4008950062338207|11|29|189",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:36:38",
+    "user_id": 6616115464,
+    "card": "4008950065534299|12|29|231",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:36:43",
+    "user_id": 6616115464,
+    "card": "4008950098058019|02|30|711",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:36:48",
+    "user_id": 6616115464,
+    "card": "4008950066155243|12|29|027",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:37:09",
+    "user_id": 6616115464,
+    "card": "4009211173567237|12|28|757",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:37:09",
+    "user_id": 6616115464,
+    "card": "4020870031816741|02|28|224",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:37:19",
+    "user_id": 6616115464,
+    "card": "4020870036635864|04|29|727",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:37:28",
+    "user_id": 6616115464,
+    "card": "4020870037354077|10|26|688",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:37:33",
+    "user_id": 6616115464,
+    "card": "4020870105926723|10|29|548",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:37:36",
+    "user_id": 6616115464,
+    "card": "4020870104323732|01|29|968",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:37:56",
+    "user_id": 6616115464,
+    "card": "4020870194223115|08|29|447",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:37:58",
+    "user_id": 6616115464,
+    "card": "4020870109753677|10|29|812",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:38:02",
+    "user_id": 6616115464,
+    "card": "4023470536501497|07|28|854",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:38:20",
+    "user_id": 6616115464,
+    "card": "4023480106991002|07|29|190",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:38:21",
+    "user_id": 6616115464,
+    "card": "4027665005760070|01|27|966",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:38:31",
+    "user_id": 6616115464,
+    "card": "4023601029024130|08|28|872",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:39:00",
+    "user_id": 6616115464,
+    "card": "4029875526372556|07|30|170",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:39:09",
+    "user_id": 6616115464,
+    "card": "4031630101332822|10|29|158",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:39:10",
+    "user_id": 6616115464,
+    "card": "4030517163059719|03|31|251",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:39:29",
+    "user_id": 6616115464,
+    "card": "4031630113182611|05|29|882",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:39:43",
+    "user_id": 6616115464,
+    "card": "4031630126462745|01|30|018",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:39:46",
+    "user_id": 6616115464,
+    "card": "4031630135023074|06|29|334",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:40:19",
+    "user_id": 6616115464,
+    "card": "4031630153995765|07|29|693",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:40:20",
+    "user_id": 6616115464,
+    "card": "4031630135822533|10|29|134",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:40:26",
+    "user_id": 6616115464,
+    "card": "4031630158239227|02|29|406",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:40:44",
+    "user_id": 6616115464,
+    "card": "4031630160542030|05|29|022",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:40:45",
+    "user_id": 6616115464,
+    "card": "4031630160982756|03|30|470",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:40:51",
+    "user_id": 6616115464,
+    "card": "4031630182365915|11|29|592",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:41:10",
+    "user_id": 6616115464,
+    "card": "4031630201047858|04|31|896",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:41:15",
+    "user_id": 6616115464,
+    "card": "4031630182720184|12|29|314",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:41:20",
+    "user_id": 6616115464,
+    "card": "4031630202785340|05|30|343",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\udf10"
+  },
+  {
+    "timestamp": "2026-09-26 20:41:38",
+    "user_id": 6616115464,
+    "card": "4031630214655366|12|30|120",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:41:44",
+    "user_id": 6616115464,
+    "card": "4031630223433342|12|29|172",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:41:48",
+    "user_id": 6616115464,
+    "card": "4031630263817933|09|29|427",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:42:05",
+    "user_id": 6616115464,
+    "card": "4031630276675765|02|29|866",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:42:05",
+    "user_id": 6616115464,
+    "card": "4031630272210914|07|29|340",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:42:12",
+    "user_id": 6616115464,
+    "card": "4031630292307716|05|30|060",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:42:39",
+    "user_id": 6616115464,
+    "card": "4031630293674775|02|31|987",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:42:39",
+    "user_id": 6616115464,
+    "card": "4031630313097833|02|30|542",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:42:40",
+    "user_id": 6616115464,
+    "card": "4031630320984627|06|29|500",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:43:06",
+    "user_id": 6616115464,
+    "card": "4031630390430352|01|30|330",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:43:08",
+    "user_id": 6616115464,
+    "card": "4031630372083237|11|28|571",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:43:12",
+    "user_id": 6616115464,
+    "card": "4031630332476810|01|30|401",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:43:28",
+    "user_id": 6616115464,
+    "card": "4031630405465401|07|30|086",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:43:32",
+    "user_id": 6616115464,
+    "card": "4031630418953203|06|30|658",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:43:37",
+    "user_id": 6616115464,
+    "card": "4031630429281446|05|30|675",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-09-26 20:44:27",
+    "user_id": 6616115464,
+    "card": "4031630439099309|04|29|634",
+    "status": "Declined",
+    "detail": "Declined | Connection Error: HTTPSConnectionPool(host='api.stripe.com', port=443): Read timed out. (read timeout=15)",
+    "proxy": "\ud83c\udf10"
+  },
+  {
+    "timestamp": "2026-09-26 20:44:27",
+    "user_id": 6616115464,
+    "card": "4031630432826302|04|30|703",
+    "status": "Declined",
+    "detail": "Declined | Connection Error: HTTPSConnectionPool(host='api.stripe.com', port=443): Read timed out. (read timeout=15)",
+    "proxy": "\ud83c\udf10"
+  },
+  {
+    "timestamp": "2026-11-14 01:39:46",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 01:42:19",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 02:45:01",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 02:50:40",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 02:55:22",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 02:57:30",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 02:59:22",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 03:09:52",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:14:04",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:25:15",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:29:10",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:30:26",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:38:46",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:39:53",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:40:32",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:44:17",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 03:45:13",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:14:40",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:14:52",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:15:08",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:15:16",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:21:26",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:21:41",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:21:56",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:22:08",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:37:41",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:37:50",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:37:57",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:38:11",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 04:52:28",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:52:40",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:52:57",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:53:10",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:54:59",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:57:20",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:57:25",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:57:40",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:57:46",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:57:55",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:58:11",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:58:13",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:58:14",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"You cannot add a new payment method so soon after the previous one.\"}}}",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:58:18",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:58:28",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:58:34",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:58:48",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:59:21",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:59:31",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:59:37",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 04:59:57",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\udde9\ud83c\uddf0"
+  },
+  {
+    "timestamp": "2026-11-14 05:21:32",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 05:21:36",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 05:21:50",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 05:22:03",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddeb\ud83c\uddf7"
+  },
+  {
+    "timestamp": "2026-11-14 05:36:04",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 05:36:17",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 05:36:34",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 05:37:04",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddec\ud83c\udde7"
+  },
+  {
+    "timestamp": "2026-11-14 05:47:55",
+    "user_id": 6616115464,
+    "card": "4806680114264978|10|28|527",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-11-14 05:48:08",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-11-14 05:48:25",
+    "user_id": 6616115464,
+    "card": "5424181057839479|04|29|655",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-11-14 05:48:39",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Approved",
+    "detail": "Approved | Payment method successfully added.",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-11-14 06:09:26",
+    "user_id": 6616115464,
+    "card": "4009070214026615|10|2031|563",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  },
+  {
+    "timestamp": "2026-11-14 06:10:10",
+    "user_id": 6616115464,
+    "card": "4628450056552293|07|27|862",
+    "status": "Declined",
+    "detail": "Declined | {\"success\":false,\"data\":{\"error\":{\"message\":\"Your card was declined.\"}}}",
+    "proxy": "\ud83c\uddf8\ud83c\uddec"
+  }
+]

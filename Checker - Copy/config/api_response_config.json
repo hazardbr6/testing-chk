@@ -1,0 +1,8 @@
+{
+  "message_paths": ["error.message", "message", "detail", "data.error.message"],
+  "status": {
+    "success_path": "success",
+    "success_value": true,
+    "approved_keywords": ["approved", "authorized", "success", "succeeded", "complete"]
+  }
+}
